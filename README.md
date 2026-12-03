@@ -10,3 +10,8 @@ Self-study repository for mechanical technical drawing (*Technisches Zeichnen*) 
 - **EX01 – Support Block** (`80 × 48 × 40 mm`, `R18` arch cutout)
   - 3-view orthographic projection (front, top, and partial section side view) with a standardized engineering title block.
   - Deliverable: [EX01_Block.pdf](./EX01_Block.pdf)
+## Exercises
+- **EX01 – Support Block** (`80 × 48 × 40 mm`, `R18` arch cutout)
+  - 3-view orthographic projection (front, top, and partial section side view) with a standardized engineering title block.
+  - AutoCAD Drawing: [EX01_Block.pdf](./EX01_Block.pdf)
+  - Python Parametric Script: [EX01_Block.py](./EX01_Block.py) · [PDF Output](./EX01_Block_Python.pdf) · [HTML Source](./EX01_Block_Python.html)
